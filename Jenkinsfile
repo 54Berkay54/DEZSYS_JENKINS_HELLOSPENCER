@@ -1,5 +1,5 @@
 pipeline {
-    agent any // Wir nutzen das System direkt, statt Docker-im-Docker
+    agent any
 
     environment {
         APP_PORT = '5556'
